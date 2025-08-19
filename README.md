@@ -79,13 +79,27 @@ This is a standard static website. You can deploy it to any static hosting provi
 
 ### Vercel / Netlify / Cloudflare Pages
 
+These platforms offer seamless deployment by connecting directly to your Git repository.
+
 1.  **Connect your Git repository**: Connect your GitHub, GitLab, or Bitbucket account where this project is hosted.
 2.  **Configure the build settings**:
     -   **Build Command**: Leave this empty. There is no build step required.
-    -   **Output Directory / Publish Directory**: Set this to the root of the project (`/` or leave empty).
+    -   **Output Directory / Publish Directory**: Set this to the root of the project (`/` or leave empty, as all files are in the root).
 3.  **Deploy**: That's it! The platform will serve the static files.
 
-There's no need for any special configuration. The site is ready to go as is.
+### Hostinger / Traditional Hosting (cPanel)
+
+For hosting providers that use a file manager like Hostinger, the process involves uploading the files manually.
+
+1.  **Prepare the files**: Make sure all files for the website are in a single folder on your computer.
+2.  **Compress the files**: Create a `.zip` archive of the entire project folder.
+3.  **Log in to your hosting panel**: Access your Hostinger hPanel or cPanel.
+4.  **Open the File Manager**: Navigate to the File Manager tool.
+5.  **Go to `public_html`**: This is the root directory for your website.
+6.  **Upload the `.zip` file**: Use the upload functionality in the File Manager.
+7.  **Extract the archive**: Once uploaded, right-click the `.zip` file and select "Extract". You can extract the files directly into `public_html`.
+
+Your website will now be live.
 
 ## Monetization & Analytics
 
