@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petabit to Petabyte Converter | Free Online Tool</title>
+    <meta name="description" content="Convert Petabit to Petabyte instantly. Free, fast, and accurate unit converter for students, professionals, and daily use.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        sky: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            300: '#7dd3fc',
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-sky-50 dark:bg-slate-900 text-slate-800 dark:text-slate-200">
+
+    <!-- Header -->
+    <header class="bg-white dark:bg-slate-800 shadow-md">
+        <nav class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="/" class="text-2xl font-bold text-sky-600 dark:text-sky-400">UnitConverters</a>
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="/" class="text-slate-600 dark:text-slate-300 hover:text-sky-500">Home</a>
+                <a href="/about.html" class="text-slate-600 dark:text-slate-300 hover:text-sky-500">About</a>
+                <a href="/contact.html" class="text-slate-600 dark:text-slate-300 hover:text-sky-500">Contact</a>
+                <a href="/blog/" class="text-slate-600 dark:text-slate-300 hover:text-sky-500">Blog</a>
+            </div>
+            <div class="flex items-center">
+                <button id="dark-mode-toggle" class="mr-4 p-2 rounded-full text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">
+                    <svg id="theme-toggle-dark-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+                    <svg id="theme-toggle-light-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.121-3.536a1 1 0 010 1.414l-.707.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM10 18a1 1 0 01-1-1v-1a1 1 0 112 0v1a1 1 0 01-1 1zM5.05 14.464l-.707-.707a1 1 0 011.414-1.414l.707.707a1 1 0 01-1.414 1.414zM1.464 6.536a1 1 0 010-1.414l.707-.707a1 1 0 111.414 1.414l-.707.707a1 1 0 01-1.414 0zM13.5 5.05l.707-.707a1 1 0 00-1.414-1.414l-.707.707a1 1 0 001.414 1.414z"></path></svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <div class="max-w-2xl mx-auto">
+            <h1 class="text-3xl font-bold text-center text-sky-800 dark:text-sky-200 mb-4">Petabit to Petabyte Converter</h1>
+
+            <div class="bg-white dark:bg-slate-800 p-6 rounded-lg shadow-lg">
+                <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+                    <!-- From Input -->
+                    <div class="flex-1 w-full">
+                        <label for="from-value" class="block text-sm font-medium text-slate-700 dark:text-slate-300">Petabit</label>
+                        <input type="number" id="from-value" class="mt-1 block w-full px-3 py-2 bg-white dark:bg-slate-700 border border-slate-300 dark:border-slate-600 rounded-md shadow-sm focus:outline-none focus:ring-sky-500 focus:border-sky-500 sm:text-sm">
+                    </div>
+
+                    <!-- Swap Icon -->
+                    <div class="flex-shrink-0">
+                        <svg class="w-8 h-8 text-sky-600 dark:text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
+                    </div>
+
+                    <!-- To Input -->
+                    <div class="flex-1 w-full">
+                        <label for="to-value" class="block text-sm font-medium text-slate-700 dark:text-slate-300">Petabyte</label>
+                        <input type="number" id="to-value" class="mt-1 block w-full px-3 py-2 bg-white dark:bg-slate-700 border border-slate-300 dark:border-slate-600 rounded-md shadow-sm focus:outline-none focus:ring-sky-500 focus:border-sky-500 sm:text-sm">
+                    </div>
+                </div>
+
+                <div class="mt-6 text-center">
+                    <button id="copy-button" class="px-4 py-2 bg-sky-600 text-white rounded-md hover:bg-sky-700">Copy Result</button>
+                    <button id="share-button" class="ml-2 px-4 py-2 bg-slate-500 text-white rounded-md hover:bg-slate-600">Share</button>
+                </div>
+                 <div id="copy-feedback" class="mt-2 text-center text-sm text-green-500 hidden">Result copied to clipboard!</div>
+            </div>
+
+            <!-- AdSense Content Placeholder -->
+            <div id="adsense-content" class="my-8 h-60 bg-slate-200 dark:bg-slate-700 flex items-center justify-center">Content Ad</div>
+
+            <div class="mt-8 text-slate-700 dark:text-slate-300 prose dark:prose-invert lg:prose-xl">
+               <!-- SEO Content can go here -->
+               <p>This free online converter allows you to convert Petabit to Petabyte instantly. It's fast, accurate, and easy to use for any of your conversion needs.</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="../assets/js/conversions.js"></script>
+    <!-- Google Analytics 4 Placeholder -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+
+    <script>
+        // Dark Mode Logic
+        const darkModeToggle = document.getElementById('dark-mode-toggle');
+        const darkIcon = document.getElementById('theme-toggle-dark-icon');
+        const lightIcon = document.getElementById('theme-toggle-light-icon');
+
+        const applyTheme = (theme) => {
+            if (theme === 'dark') {
+                document.documentElement.classList.add('dark');
+                darkIcon.classList.remove('hidden');
+                lightIcon.classList.add('hidden');
+            } else {
+                document.documentElement.classList.remove('dark');
+                darkIcon.classList.add('hidden');
+                lightIcon.classList.remove('hidden');
+            }
+        };
+        const currentTheme = localStorage.getItem('theme') || 'light';
+        applyTheme(currentTheme);
+
+        darkModeToggle.addEventListener('click', () => {
+            const newTheme = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
+            localStorage.setItem('theme', newTheme);
+            applyTheme(newTheme);
+        });
+
+        // Converter Logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const fromInput = document.getElementById('from-value');
+            const toInput = document.getElementById('to-value');
+            const copyButton = document.getElementById('copy-button');
+            const shareButton = document.getElementById('share-button');
+            const copyFeedback = document.getElementById('copy-feedback');
+
+            const converterData = window.converters.find(c => c.from === 'Petabit' && c.to === 'Petabyte');
+
+            if (converterData) {
+                fromInput.addEventListener('input', () => {
+                    const fromValue = parseFloat(fromInput.value);
+                    if (!isNaN(fromValue)) {
+                        toInput.value = converterData.formula(fromValue);
+                    } else {
+                        toInput.value = '';
+                    }
+                });
+
+                toInput.addEventListener('input', () => {
+                    const toValue = parseFloat(toInput.value);
+                    if (!isNaN(toValue)) {
+                        fromInput.value = converterData.reverse(toValue);
+                    } else {
+                        fromInput.value = '';
+                    }
+                });
+            }
+
+            copyButton.addEventListener('click', () => {
+                const result = toInput.value || fromInput.value;
+                if(result) {
+                    navigator.clipboard.writeText(result).then(() => {
+                        copyFeedback.textContent = `Copied "${result}" to clipboard!`;
+                        copyFeedback.classList.remove('hidden');
+                        setTimeout(() => copyFeedback.classList.add('hidden'), 2000);
+                    });
+                }
+            });
+
+            shareButton.addEventListener('click', () => {
+                 navigator.clipboard.writeText(window.location.href).then(() => {
+                    copyFeedback.textContent = 'Copied page URL to clipboard!';
+                    copyFeedback.classList.remove('hidden');
+                    setTimeout(() => copyFeedback.classList.add('hidden'), 2000);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
